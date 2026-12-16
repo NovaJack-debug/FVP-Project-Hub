@@ -1,9 +1,14 @@
 # FVP 补丁项目导航
 
-按游戏和需要的功能选择项目。每个链接都指向对应仓库，兼容版本、安装说明和下载入口请查看该项目的 README。
+想继续使用原版引擎，可选择文本回跳补丁。想要高清渲染和立绘鉴赏增强，请按游戏选择 RFVP 补丁。已有原版存档可用转换器单独迁移。
 
-| 项目 | 适用场景 |
-| --- | --- |
-| [FVP 文本回跳](https://github.com/NovaJack-debug/fvp-text-jump) | 原版FVP引擎想从对话历史返回之前读过的台词时，从这里查看支持的游戏和对应补丁。 |
-| [《樱花萌放》高清补丁](https://github.com/NovaJack-debug/Sakura-1440p-patch) | 为《樱花萌放。》提供 1440p 渲染、立绘鉴赏缩放与文本回跳。[1.26 下载](https://github.com/NovaJack-debug/Sakura-1440p-patch/releases/tag/1.26) 适用于日文原版和两版萌译汉化，新增 60%～150% 字号、注释联动和逐字自适应阴影。[阅读设置](https://github.com/NovaJack-debug/Sakura-1440p-patch/blob/main/docs/development.md#126-自适应文字) |
-| [FAVORITE HD 多合一体验优化补丁](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch) | 适用于《星空的记忆 HD》《星空的记忆 Eternal Heart HD》《五彩斑斓》三部曲 HD，以及《星辰恋曲的白色永恒 HD》和 Finale HD。支持立绘鉴赏缩放、拖动与旋转、高清文字、LOG 与 F7 回跳、窗口缩放、F6 复位和原版图标。[1.08 下载](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/releases/tag/1.08) 支持 60%～150% 字号和逐字自适应阴影。[阅读设置](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/blob/main/docs/adaptive-text.md)。自动存档与快速存档均可跨启动回跳，另附可选的七作全解锁包。[白永立绘说明](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/blob/main/docs/gallery-zoom.md) · [窗口与图标原理](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/blob/window-icons/docs/window-icons.md) |
+| 项目 | 适用场景 | 下载 |
+| --- | --- | --- |
+| [FVP 文本回跳](https://github.com/NovaJack-debug/fvp-text-jump) | 保留原版 FVP 引擎，从对话历史回到已读台词。 | [1.11](https://github.com/NovaJack-debug/fvp-text-jump/releases/tag/1.11) |
+| [樱花萌放高清补丁](https://github.com/NovaJack-debug/Sakura-1440p-patch) | 1440p、立绘鉴赏、LOG 和 F7 回跳、自适应文字。支持日文版、萌译两版及 Steam 官中 v1.0.2 / v1.18.2。查看 [Steam 启动、计时与云存档设置](https://github.com/NovaJack-debug/Sakura-1440p-patch/blob/main/docs/usage-steam.txt)。 | [1.27](https://github.com/NovaJack-debug/Sakura-1440p-patch/releases/tag/1.27) |
+| [FAVORITE HD 多合一补丁](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch) | 星空的记忆两作、五彩斑斓三部曲、星辰恋曲的白色永恒本篇与 Finale。支持立绘缩放、拖动与旋转、高清文字、回跳和窗口缩放。本版修复 OP 画面裁切。 | [1.09](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/releases/tag/1.09) |
+| [FVP 存档转换器](https://github.com/NovaJack-debug/FVP-Save-Bridge) | 从原版 FVP 导出进度及手动、自动、快速存档，供上述两个 RFVP 补丁试读。剧情续玩为实验功能，请先备份。 | [1.00](https://github.com/NovaJack-debug/FVP-Save-Bridge/releases/tag/1.00) |
+
+## 常用说明
+
+[存档迁移与回退](https://github.com/NovaJack-debug/FVP-Save-Bridge/blob/main/使用说明.txt) · [樱花萌放技术文档](https://github.com/NovaJack-debug/Sakura-1440p-patch/blob/main/docs/development.md) · [七作阅读设置](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/blob/main/docs/adaptive-text.md) · [立绘鉴赏](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/blob/main/docs/gallery-zoom.md) · [窗口与图标](https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch/blob/main/docs/window-icons.md)
